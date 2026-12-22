@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" shape-rendering="crispEdges">
+<rect width="256" height="256" fill="#000000"/>
+<rect x="0" y="32" width="32" height="32" fill="#992749"/>
+<rect x="32" y="32" width="192" height="32" fill="#ae3c5c"/>
+<rect x="224" y="32" width="32" height="32" fill="#992749"/>
+<rect x="0" y="64" width="32" height="32" fill="#471222"/>
+<rect x="32" y="64" width="32" height="32" fill="#79444a"/>
+<rect x="64" y="64" width="32" height="64" fill="#47abcf"/>
+<rect x="96" y="64" width="64" height="32" fill="#9a4054"/>
+<rect x="160" y="64" width="32" height="64" fill="#e6bf54"/>
+<rect x="192" y="64" width="32" height="32" fill="#79444a"/>
+<rect x="224" y="64" width="32" height="32" fill="#471222"/>
+<rect x="32" y="96" width="32" height="32" fill="#7e4949"/>
+<rect x="96" y="96" width="64" height="32" fill="#51513a"/>
+<rect x="192" y="96" width="32" height="32" fill="#7e4949"/>
+<rect x="32" y="128" width="192" height="32" fill="#575738"/>
+<rect x="32" y="160" width="192" height="32" fill="#5d5d36"/>
+<rect x="32" y="192" width="192" height="32" fill="#636334"/>
+</svg>
